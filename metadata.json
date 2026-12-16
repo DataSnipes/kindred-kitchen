@@ -1,0 +1,6 @@
+{
+  "name": "Kindred Kitchen",
+  "description": "A community recipe and foodie social platform where home cooks share nourishing dishes and flag compatibility for gluten, celiac, salicylate sensitivity, lactose intolerance, and diabetes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
